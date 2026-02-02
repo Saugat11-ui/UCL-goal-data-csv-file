@@ -1,0 +1,43 @@
+match_id,date,home_team,away_team,HTHG,HTAG
+1,2025-10-21,Real Madrid,Dortmund,0,2
+2,2025-10-22,Barcelona,Bayern Munich,3,1
+3,2025-11-05,Liverpool,Bayer Leverkusen,0,0
+4,2025-11-05,Sporting CP,Man City,1,1
+5,2025-11-26,Inter Milan,RB Leipzig,1,0
+6,2025-11-26,Man City,Feyenoord,1,0
+7,2025-11-27,Aston Villa,Juventus,0,0
+8,2025-12-10,Arsenal,Monaco,2,0
+9,2025-12-10,Atalanta,Real Madrid,2,1
+10,2025-12-11,Atletico Madrid,Slovan Bratislava,1,0
+11,2026-01-21,AC Milan,Girona,1,0
+12,2026-01-21,Shakhtar Donetsk,Brest,0,1
+13,2026-01-21,Sparta Prague,RB Salzburg,1,0
+14,2026-01-22,PSG,Man City,1,1
+15,2026-01-22,Lille,Sturm Graz,1,0
+16,2026-01-22,PSV Eindhoven,Red Star Belgrade,0,0
+17,2026-01-22,Celtic,Dinamo Zagreb,1,0
+18,2026-01-22,Young Boys,Stuttgart,0,1
+19,2026-01-22,Bodo/Glimt,Ajax,1,0
+20,2026-01-22,Olympiacos,Copenhagen,1,1
+21,2026-01-22,Qarabag,Benfica,1,0
+22,2026-01-22,Slavia Prague,Frankfurt,0,0
+23,2026-01-22,Villarreal,Club Brugge,0,1
+24,2026-01-22,Napoli,Kairat Almaty,1,0
+25,2026-01-28,Benfica,Real Madrid,0,0
+26,2026-01-28,Barcelona,Copenhagen,0,0
+27,2026-01-28,Arsenal,Kairat Almaty,0,0
+28,2026-01-28,PSG,Newcastle,0,0
+29,2026-01-28,Man City,Galatasaray,0,0
+30,2026-01-28,Liverpool,Qarabag,0,0
+31,2026-01-28,Bayer Leverkusen,Villarreal,0,0
+32,2026-01-28,Dortmund,Inter Milan,0,0
+33,2026-01-28,Napoli,Chelsea,0,0
+34,2026-01-28,Monaco,Juventus,0,0
+35,2026-01-28,Frankfurt,Tottenham,0,0
+36,2026-01-28,Club Brugge,Marseille,0,0
+37,2026-01-28,PSV,Bayern Munich,0,0
+38,2026-01-28,Ajax,Olympiacos,0,0
+39,2026-01-28,Union SG,Atalanta,0,0
+40,2026-01-28,Athletic Bilbao,Sporting CP,0,0
+41,2026-01-28,Pafos,Slavia Prague,0,0
+42,2026-01-28,Brest,Lorient,0,0
